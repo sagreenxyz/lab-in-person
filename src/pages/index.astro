@@ -1,0 +1,95 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const base = import.meta.env.BASE_URL;
+
+const topics = [
+  {
+    slug: 'hand-hygiene-ppe',
+    title: 'Hand Hygiene & PPE',
+    description: 'Proper handwashing technique, alcohol-based hand rub, and personal protective equipment selection and donning/doffing.',
+    icon: '🧼',
+  },
+  {
+    slug: 'vital-signs-pain',
+    title: 'Vital Signs & Pain Assessment',
+    description: 'Measuring temperature, pulse, respirations, blood pressure, oxygen saturation, and standardized pain assessment tools.',
+    icon: '📊',
+  },
+  {
+    slug: 'transfers-gait-oral-hygiene',
+    title: 'Transfers, Gait Belt & Oral Hygiene',
+    description: 'Safe patient transfers, gait belt use, and oral hygiene care for the unconscious patient.',
+    icon: '🚶',
+  },
+  {
+    slug: 'bed-bath-linen',
+    title: 'Bed Bath & Linen Change',
+    description: 'Complete bed bath procedure and linen change of an occupied bed with infection-control principles.',
+    icon: '🛏️',
+  },
+  {
+    slug: 'intake-output-urine-bedpan',
+    title: 'I&O, Urine Specimen & Bedpan',
+    description: 'Measuring and recording intake and output, urine specimen collection techniques, and bedpan assistance.',
+    icon: '🧪',
+  },
+  {
+    slug: 'glucose-meds-oxygen-suction',
+    title: 'Glucose, Medications, Oxygen & Suctioning',
+    description: 'Blood glucose monitoring, PO/SQ/IM medication administration, 6 rights, oxygen delivery, and oropharyngeal suctioning.',
+    icon: '💉',
+  },
+  {
+    slug: 'head-to-toe',
+    title: 'Head-to-Toe Assessment',
+    description: 'Systematic full and focused head-to-toe physical assessment techniques.',
+    icon: '🔍',
+  },
+  {
+    slug: 'sterile-technique-catheter',
+    title: 'Sterile Technique & Urinary Catheter',
+    description: 'Sterile gloving, sterile field maintenance, and indwelling urinary catheter insertion.',
+    icon: '🩺',
+  },
+  {
+    slug: 'topical-nebulizer',
+    title: 'Topical & Nebulizer Medications',
+    description: 'Administration of topical medications and nebulizer treatments with patient education.',
+    icon: '💊',
+  },
+  {
+    slug: 'ngt-enteral-nursing-process',
+    title: 'NGT, Enteral Feedings & Nursing Process',
+    description: 'Nasogastric tube insertion/removal, enteral feedings, the nursing process, and concept mapping.',
+    icon: '📋',
+  },
+  {
+    slug: 'clinical-judgment',
+    title: 'Clinical Judgment Model',
+    description: 'NCSBN Clinical Judgment Measurement Model: recognize cues, analyze, prioritize, generate solutions, take action, evaluate.',
+    icon: '🧠',
+  },
+];
+---
+
+<Layout title="Home">
+  <h1>Nursing Skills Lab</h1>
+  <p>Welcome to the Nursing Skills Lab reference guide. Select a topic below to review the key skills, steps, and clinical concepts.</p>
+
+  <div class="topic-grid">
+    {topics.map(topic => (
+      <a href={`${base}topics/${topic.slug}`} class="topic-card" style="text-decoration:none;color:inherit;">
+        <div class="topic-card-header">
+          <h3>{topic.icon} {topic.title}</h3>
+        </div>
+        <div class="topic-card-body">
+          <p>{topic.description}</p>
+        </div>
+        <div class="topic-card-footer">
+          <span class="btn btn-primary">View Skill →</span>
+        </div>
+      </a>
+    ))}
+  </div>
+</Layout>

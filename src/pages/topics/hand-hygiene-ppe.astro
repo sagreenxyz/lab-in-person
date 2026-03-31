@@ -1,0 +1,107 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="Hand Hygiene & PPE">
+  <div class="breadcrumb"><a href={base}>Home</a> › Hand Hygiene &amp; PPE</div>
+
+  <h1>🧼 Hand Hygiene &amp; Personal Protective Equipment (PPE)</h1>
+
+  <div class="content-section">
+    <h2>Hand Hygiene</h2>
+    <p>Hand hygiene is the single most important measure to prevent the spread of infection in health care settings.</p>
+
+    <h3>When to Perform Hand Hygiene</h3>
+    <ul>
+      <li>Before and after patient contact</li>
+      <li>Before a clean/aseptic procedure</li>
+      <li>After body fluid exposure risk</li>
+      <li>After touching the patient's surroundings</li>
+      <li>After removing gloves</li>
+    </ul>
+
+    <h3>Handwashing with Soap and Water (40–60 seconds)</h3>
+    <ol class="steps">
+      <li>Wet hands with warm running water.</li>
+      <li>Apply sufficient soap to cover all surfaces.</li>
+      <li>Rub palms together vigorously.</li>
+      <li>Rub the back of each hand with the other palm, fingers interlaced.</li>
+      <li>Interlace fingers palm-to-palm and rub between fingers.</li>
+      <li>Cup fingers of one hand and rub the back of interlaced fingers of the other hand.</li>
+      <li>Rotationally rub the left thumb using the right hand, then repeat for the right thumb.</li>
+      <li>Rub fingertips of each hand in the opposite palm using circular motion.</li>
+      <li>Rinse hands under running water.</li>
+      <li>Dry hands thoroughly with a single-use towel.</li>
+      <li>Use the towel to turn off the faucet.</li>
+    </ol>
+
+    <h3>Alcohol-Based Hand Rub (20–30 seconds)</h3>
+    <ol class="steps">
+      <li>Apply a palmful of product.</li>
+      <li>Rub palms together.</li>
+      <li>Rub the back of each hand with the other palm.</li>
+      <li>Interlace fingers and rub between them.</li>
+      <li>Rub back of interlaced fingers into opposite palm.</li>
+      <li>Rotationally rub each thumb.</li>
+      <li>Rub fingertips of each hand in the opposite palm.</li>
+      <li>Rub wrists. Allow to dry completely.</li>
+    </ol>
+
+    <div class="info-box">
+      <strong>Note:</strong> Use soap and water when hands are visibly soiled or after caring for a patient with <em>Clostridioides difficile</em> (C. diff) infection, as alcohol does not kill C. diff spores.
+    </div>
+  </div>
+
+  <div class="content-section">
+    <h2>Personal Protective Equipment (PPE)</h2>
+    <p>PPE creates a barrier between the health care worker and infectious material.</p>
+
+    <h3>Types of PPE</h3>
+    <table>
+      <thead><tr><th>PPE Item</th><th>Purpose</th><th>Precaution Type</th></tr></thead>
+      <tbody>
+        <tr><td>Gloves</td><td>Protect hands from blood, body fluids, contaminated surfaces</td><td>Standard, Contact</td></tr>
+        <tr><td>Gown</td><td>Protect clothing and skin from splashes/contamination</td><td>Contact, Droplet</td></tr>
+        <tr><td>Surgical Mask</td><td>Protect mucous membranes from droplets</td><td>Droplet</td></tr>
+        <tr><td>N95 Respirator</td><td>Filter airborne particles ≥0.3 µm</td><td>Airborne</td></tr>
+        <tr><td>Eye Protection / Face Shield</td><td>Protect eyes and face from splashes/sprays</td><td>Standard, Droplet</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Donning PPE (Putting On)</h3>
+    <ol class="steps">
+      <li>Perform hand hygiene.</li>
+      <li>Put on the gown — tie at neck and waist.</li>
+      <li>Put on the mask or respirator and mold to fit face.</li>
+      <li>Put on eye protection (goggles or face shield).</li>
+      <li>Put on gloves — ensure gloves cover the gown cuffs.</li>
+    </ol>
+
+    <h3>Doffing PPE (Removing) — Most Contaminated First</h3>
+    <ol class="steps">
+      <li>Remove gloves: grip outside of one glove, peel off turning inside out; hold in gloved hand; slide fingers under cuff of remaining glove; peel off turning inside out over the first glove. Discard.</li>
+      <li>Perform hand hygiene.</li>
+      <li>Remove gown: unfasten ties; peel gown away from neck and shoulders, turning inside out; roll into a bundle and discard.</li>
+      <li>Perform hand hygiene.</li>
+      <li>Remove eye protection by handling the strap or earpieces only.</li>
+      <li>Remove mask by handling ties or ear loops only — do not touch the front.</li>
+      <li>Perform hand hygiene.</li>
+    </ol>
+
+    <div class="warning-box">
+      <strong>⚠️ Key Principle:</strong> When doffing, always assume the front of the PPE is contaminated. Avoid touching your face.
+    </div>
+
+    <h3>Transmission-Based Precautions Summary</h3>
+    <table>
+      <thead><tr><th>Precaution</th><th>Route</th><th>PPE Required</th><th>Examples</th></tr></thead>
+      <tbody>
+        <tr><td>Standard</td><td>All patients</td><td>Gloves, gown, mask, eye protection as indicated</td><td>All patients</td></tr>
+        <tr><td>Contact</td><td>Direct/indirect contact</td><td>Gloves, gown</td><td>MRSA, VRE, C. diff</td></tr>
+        <tr><td>Droplet</td><td>Large droplets (&gt;5 µm)</td><td>Surgical mask, eye protection</td><td>Influenza, COVID-19 (droplet component)</td></tr>
+        <tr><td>Airborne</td><td>Droplet nuclei (&lt;5 µm)</td><td>N95 respirator, negative-pressure room</td><td>TB, Measles, Varicella</td></tr>
+      </tbody>
+    </table>
+  </div>
+</Layout>

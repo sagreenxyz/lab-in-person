@@ -1,0 +1,154 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="Vital Signs & Pain Assessment">
+  <div class="breadcrumb"><a href={base}>Home</a> › Vital Signs &amp; Pain Assessment</div>
+
+  <h1>📊 Vital Signs &amp; Pain Assessment</h1>
+
+  <div class="content-section">
+    <h2>Vital Signs Overview</h2>
+    <p>Vital signs provide objective data about a patient's physiological status. They include temperature (T), pulse (P), respirations (R), blood pressure (BP), and oxygen saturation (SpO₂).</p>
+
+    <h3>Normal Adult Ranges</h3>
+    <table>
+      <thead><tr><th>Vital Sign</th><th>Normal Range</th><th>Unit</th></tr></thead>
+      <tbody>
+        <tr><td>Temperature</td><td>36.1 – 37.2</td><td>°C (96.9 – 99.0 °F)</td></tr>
+        <tr><td>Pulse (heart rate)</td><td>60 – 100</td><td>beats/min</td></tr>
+        <tr><td>Respirations</td><td>12 – 20</td><td>breaths/min</td></tr>
+        <tr><td>Blood Pressure</td><td>&lt;120/&lt;80</td><td>mmHg</td></tr>
+        <tr><td>Oxygen Saturation (SpO₂)</td><td>≥95</td><td>%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="content-section">
+    <h2>Temperature</h2>
+    <h3>Routes and Considerations</h3>
+    <table>
+      <thead><tr><th>Route</th><th>Normal Value</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Oral</td><td>37.0 °C / 98.6 °F</td><td>Most common; wait 15–30 min after eating/drinking/smoking</td></tr>
+        <tr><td>Rectal</td><td>37.5 °C (0.5° higher)</td><td>Most accurate; contraindicated in rectal surgery, neutropenia</td></tr>
+        <tr><td>Axillary</td><td>36.5 °C (0.5° lower)</td><td>Least accurate; used in newborns</td></tr>
+        <tr><td>Tympanic</td><td>≈37.0 °C</td><td>Rapid; affected by cerumen and positioning</td></tr>
+        <tr><td>Temporal</td><td>≈37.0 °C</td><td>Non-invasive; scanning across forehead</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="content-section">
+    <h2>Pulse (Heart Rate)</h2>
+    <ol class="steps">
+      <li>Use the pads of your index and middle fingers (not the thumb) on the radial artery at the wrist.</li>
+      <li>Count beats for 60 seconds (or 30 seconds × 2 if regular rhythm).</li>
+      <li>Note rate, rhythm (regular/irregular), and amplitude (strength).</li>
+    </ol>
+    <div class="info-box"><strong>Tip:</strong> If rhythm is irregular, always count for a full 60 seconds.</div>
+
+    <h3>Common Sites</h3>
+    <ul>
+      <li><strong>Radial</strong> – most common clinical site</li>
+      <li><strong>Apical</strong> – over apex of heart; used for infants, cardiac patients, before administering cardiac drugs</li>
+      <li><strong>Carotid</strong> – emergencies and CPR assessment</li>
+      <li><strong>Brachial</strong> – used during BP measurement and infant CPR</li>
+      <li><strong>Pedal (Dorsalis pedis / Posterior tibial)</strong> – peripheral vascular assessment</li>
+    </ul>
+  </div>
+
+  <div class="content-section">
+    <h2>Respirations</h2>
+    <ol class="steps">
+      <li>After counting the pulse, keep fingers on the wrist and observe chest rise and fall (patient should be unaware).</li>
+      <li>Count each complete rise-and-fall as one breath for 60 seconds (or 30 × 2 if regular).</li>
+      <li>Note rate, depth (shallow/normal/deep), and rhythm.</li>
+    </ol>
+
+    <h3>Abnormal Respiratory Patterns</h3>
+    <table>
+      <thead><tr><th>Term</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td>Tachypnea</td><td>&gt;20 breaths/min</td></tr>
+        <tr><td>Bradypnea</td><td>&lt;12 breaths/min</td></tr>
+        <tr><td>Apnea</td><td>Cessation of breathing</td></tr>
+        <tr><td>Dyspnea</td><td>Difficulty breathing / shortness of breath</td></tr>
+        <tr><td>Cheyne-Stokes</td><td>Crescendo-decrescendo cycles with periods of apnea</td></tr>
+        <tr><td>Kussmaul</td><td>Deep, rapid; seen in diabetic ketoacidosis</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="content-section">
+    <h2>Blood Pressure</h2>
+    <h3>Procedure (Auscultatory Method)</h3>
+    <ol class="steps">
+      <li>Patient seated or supine; arm at heart level; no caffeine/exercise/smoking for 30 min.</li>
+      <li>Select correct cuff size (bladder should encircle 80% of arm).</li>
+      <li>Palpate the brachial artery; center the bladder over it; cuff 2–3 cm above the antecubital fossa.</li>
+      <li>Inflate cuff 30 mmHg above the point where the radial pulse disappears (palpatory estimate).</li>
+      <li>Place stethoscope over brachial artery; deflate at 2–3 mmHg/sec.</li>
+      <li>First Korotkoff sound = systolic; last sound = diastolic.</li>
+    </ol>
+
+    <h3>BP Classifications (Adult)</h3>
+    <table>
+      <thead><tr><th>Category</th><th>Systolic</th><th>Diastolic</th></tr></thead>
+      <tbody>
+        <tr><td>Normal</td><td>&lt;120</td><td>&lt;80</td></tr>
+        <tr><td>Elevated</td><td>120–129</td><td>&lt;80</td></tr>
+        <tr><td>Hypertension Stage 1</td><td>130–139</td><td>80–89</td></tr>
+        <tr><td>Hypertension Stage 2</td><td>≥140</td><td>≥90</td></tr>
+        <tr><td>Hypertensive Crisis</td><td>&gt;180</td><td>&gt;120</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="content-section">
+    <h2>Oxygen Saturation (SpO₂)</h2>
+    <p>Pulse oximetry uses light wavelengths to estimate the percentage of hemoglobin saturated with oxygen.</p>
+    <ul>
+      <li>Normal: ≥95% (may be lower in chronic lung disease, e.g., COPD baseline ~88–92%)</li>
+      <li>Place probe on fingertip, earlobe, or toe; avoid painted nails or nail polish</li>
+      <li>False readings: hypotension, peripheral vasoconstriction, motion artifact, anemia, carbon monoxide poisoning</li>
+    </ul>
+    <div class="danger-box"><strong>Action:</strong> SpO₂ &lt;90% requires immediate nursing intervention and provider notification.</div>
+  </div>
+
+  <div class="content-section">
+    <h2>Pain Assessment</h2>
+    <p>Pain is the "5th vital sign." Use a validated scale based on patient's cognitive/developmental status.</p>
+
+    <h3>Common Pain Scales</h3>
+    <table>
+      <thead><tr><th>Scale</th><th>Population</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td>Numeric Rating Scale (NRS)</td><td>Adults, cognitively intact</td><td>0 (no pain) to 10 (worst possible pain)</td></tr>
+        <tr><td>Visual Analog Scale (VAS)</td><td>Adults</td><td>100-mm line from "no pain" to "worst pain"</td></tr>
+        <tr><td>Wong-Baker FACES</td><td>Children ≥3 yr, cognitive impairment</td><td>6 faces from happy (0) to crying (10)</td></tr>
+        <tr><td>FLACC</td><td>Infants, non-verbal</td><td>Face, Legs, Activity, Cry, Consolability (0–10)</td></tr>
+        <tr><td>CPOT</td><td>ICU/non-verbal adults</td><td>Critical-Care Pain Observation Tool (0–8)</td></tr>
+        <tr><td>PAINAD</td><td>Dementia patients</td><td>Pain Assessment in Advanced Dementia (0–10)</td></tr>
+      </tbody>
+    </table>
+
+    <h3>PQRSTU Pain Assessment Framework</h3>
+    <table>
+      <thead><tr><th>Letter</th><th>Meaning</th><th>Sample Question</th></tr></thead>
+      <tbody>
+        <tr><td>P</td><td>Provocation / Palliation</td><td>"What makes it better or worse?"</td></tr>
+        <tr><td>Q</td><td>Quality</td><td>"Describe the pain — sharp, dull, burning?"</td></tr>
+        <tr><td>R</td><td>Radiation / Region</td><td>"Does it spread anywhere else?"</td></tr>
+        <tr><td>S</td><td>Severity</td><td>"Rate your pain 0–10."</td></tr>
+        <tr><td>T</td><td>Timing</td><td>"Constant or intermittent? When did it start?"</td></tr>
+        <tr><td>U</td><td>Understanding / Impact</td><td>"How does this affect your daily activities?"</td></tr>
+      </tbody>
+    </table>
+
+    <div class="info-box">
+      <strong>Reassessment:</strong> Reassess pain 30–60 minutes after oral analgesics, 15–30 minutes after IV analgesics, and with each vital sign check.
+    </div>
+  </div>
+</Layout>

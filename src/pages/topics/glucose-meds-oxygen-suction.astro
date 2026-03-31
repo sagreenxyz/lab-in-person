@@ -1,0 +1,171 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="Glucose, Medications, Oxygen & Suctioning">
+  <div class="breadcrumb"><a href={base}>Home</a> › Glucose, Medications, Oxygen &amp; Suctioning</div>
+
+  <h1>💉 Blood Glucose Monitoring, Medication Administration, Oxygen Delivery &amp; Oropharyngeal Suctioning</h1>
+
+  <div class="content-section">
+    <h2>Blood Glucose Monitoring</h2>
+    <ol class="steps">
+      <li>Perform hand hygiene; don gloves. Verify provider order and patient identity (2 identifiers).</li>
+      <li>Gather glucometer, lancet, test strips (check expiration), alcohol wipe, gauze.</li>
+      <li>Warm the fingertip (rubbing, warm cloth) to increase blood flow.</li>
+      <li>Clean the fingertip with alcohol and allow to dry completely (wet alcohol can dilute sample).</li>
+      <li>Puncture the lateral side of the fingertip (less nerve endings than the pad) with lancet.</li>
+      <li>Wipe away first drop of blood (may be diluted with tissue fluid).</li>
+      <li>Apply second drop to test strip; do not smear.</li>
+      <li>Apply light pressure to puncture site with gauze; rotate sites.</li>
+      <li>Read result on glucometer. Document result and notify provider of values outside target range.</li>
+    </ol>
+
+    <table>
+      <thead><tr><th>Blood Glucose</th><th>Clinical Status</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td>&lt;70 mg/dL</td><td>Hypoglycemia</td><td>Treat immediately (15g fast carb); recheck in 15 min; notify provider</td></tr>
+        <tr><td>70–180 mg/dL</td><td>Target range (hospitalized)</td><td>Document; continue plan</td></tr>
+        <tr><td>180–250 mg/dL</td><td>Elevated</td><td>Notify provider; assess for symptoms</td></tr>
+        <tr><td>&gt;250 mg/dL</td><td>Hyperglycemia / possible DKA risk</td><td>Notify provider; check ketones per order</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="content-section">
+    <h2>The 6 Rights of Medication Administration</h2>
+    <table>
+      <thead><tr><th>#</th><th>Right</th><th>How to Verify</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>Right Patient</strong></td><td>Check 2 identifiers (name + DOB, or name + MRN) against MAR and wristband</td></tr>
+        <tr><td>2</td><td><strong>Right Medication</strong></td><td>Compare medication label to MAR at least 3 times (pulling, preparing, administering)</td></tr>
+        <tr><td>3</td><td><strong>Right Dose</strong></td><td>Verify dose; calculate if needed; have a second nurse check high-alert meds</td></tr>
+        <tr><td>4</td><td><strong>Right Route</strong></td><td>Confirm ordered route matches preparation; never change route without order</td></tr>
+        <tr><td>5</td><td><strong>Right Time</strong></td><td>Administer within ±30 min of scheduled time (≤1 hr for time-sensitive meds)</td></tr>
+        <tr><td>6</td><td><strong>Right Documentation</strong></td><td>Sign/document immediately after administration — not before</td></tr>
+      </tbody>
+    </table>
+    <div class="info-box">
+      <strong>Additional Rights (often cited):</strong> Right reason (indication), right assessment (appropriate before giving), right to refuse, right education, right evaluation (reassess after).
+    </div>
+  </div>
+
+  <div class="content-section">
+    <h2>Oral (PO) Medication Administration</h2>
+    <ol class="steps">
+      <li>Perform hand hygiene; don clean gloves as indicated.</li>
+      <li>Verify 6 rights; scan MAR barcode if available.</li>
+      <li>Pour tablets/capsules without touching (into cup). Liquid: pour at eye level; pour away from label.</li>
+      <li>Assess swallowing ability; position HOB ≥30°.</li>
+      <li>Provide water unless contraindicated.</li>
+      <li>Observe patient swallow each dose; stay until all medication is taken.</li>
+      <li>Document on MAR immediately.</li>
+    </ol>
+    <div class="warning-box"><strong>⚠️ Never crush enteric-coated, extended-release, or sublingual tablets</strong> without pharmacist confirmation.</div>
+  </div>
+
+  <div class="content-section">
+    <h2>Subcutaneous (SQ) Injection</h2>
+    <p>Delivers medication into the fatty tissue below the dermis. Slower absorption than IM. Common sites: abdomen (rotate 1 inch from navel), outer upper arm, anterior thigh, upper back.</p>
+
+    <ol class="steps">
+      <li>Perform hand hygiene; don gloves. Verify 6 rights.</li>
+      <li>Select and rotate site; avoid bruised, scarred, or lipohypertrophic tissue.</li>
+      <li>Clean site with alcohol wipe; allow to dry 30 seconds.</li>
+      <li>Use 25–27 gauge, 3/8–5/8 inch needle. Draw up medication; remove air bubbles (for non-insulin syringes).</li>
+      <li>Pinch 1–2 inches of skin (bunching).</li>
+      <li>Insert needle at 45–90° angle — 45° for thin patients, 90° for those with adequate adipose tissue.</li>
+      <li>Release skin; do not aspirate (current evidence-based practice for SQ injections).</li>
+      <li>Inject medication slowly; withdraw needle at same angle.</li>
+      <li>Apply gentle pressure; do not rub (can damage tissue or accelerate absorption).</li>
+      <li>Engage safety device; dispose of needle in sharps container without recapping.</li>
+      <li>Document; monitor patient response.</li>
+    </ol>
+  </div>
+
+  <div class="content-section">
+    <h2>Intramuscular (IM) Injection</h2>
+    <p>Delivers medication into muscle tissue for faster absorption than SQ. Maximum volume: 3 mL (deltoid: 1 mL; ventrogluteal: 3 mL).</p>
+
+    <h3>Preferred Sites</h3>
+    <table>
+      <thead><tr><th>Site</th><th>Landmark</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Ventrogluteal</td><td>Greater trochanter + iliac crest triangle (von Hochstetter site)</td><td>Preferred — free of major nerves/vessels; can use in all adults</td></tr>
+        <tr><td>Vastus lateralis</td><td>Outer, middle third of thigh</td><td>Preferred in infants/toddlers; acceptable for adults</td></tr>
+        <tr><td>Deltoid</td><td>2–3 finger-widths below acromion process</td><td>Small volume only (≤1 mL); vaccines; avoid if muscle poorly developed</td></tr>
+        <tr><td>Dorsogluteal</td><td>Upper outer quadrant of gluteal area</td><td>No longer recommended — risk of sciatic nerve injury</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Z-Track Technique (Standard for IM)</h3>
+    <ol class="steps">
+      <li>Perform hand hygiene; don gloves. Verify 6 rights.</li>
+      <li>Draw up medication; change to new needle after drawing (prevents tissue irritation).</li>
+      <li>Clean site; allow to dry.</li>
+      <li>Pull skin laterally 1–1.5 inches with non-dominant hand (creates Z-track).</li>
+      <li>Insert needle at 90° with a smooth, dart-like motion. Use a 22–23 gauge, 1–1.5 inch needle.</li>
+      <li>Aspirate for 5–10 seconds (for volumes &gt;1 mL or sites near vasculature; not required for vaccine administration).</li>
+      <li>Inject medication slowly (1 mL per 10 seconds); wait 10 seconds after last mL.</li>
+      <li>Withdraw needle; release skin — Z-track seals medication in muscle.</li>
+      <li>Apply pressure; do not rub. Engage safety device; discard in sharps container.</li>
+      <li>Document; monitor for adverse effects.</li>
+    </ol>
+  </div>
+
+  <div class="content-section">
+    <h2>Oxygen Delivery &amp; Flow Rates</h2>
+    <table>
+      <thead><tr><th>Device</th><th>Flow Rate</th><th>FiO₂ Delivered</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Nasal Cannula</td><td>1–6 L/min</td><td>24–44%</td><td>Comfortable; FiO₂ rises ~4% per L/min above room air (21%)</td></tr>
+        <tr><td>Simple Face Mask</td><td>5–10 L/min</td><td>35–50%</td><td>Min 5 L/min to flush CO₂; not for precise FiO₂</td></tr>
+        <tr><td>Partial Rebreather Mask</td><td>6–10 L/min</td><td>40–60%</td><td>Has reservoir bag; bag should not fully deflate on inhalation</td></tr>
+        <tr><td>Non-Rebreather Mask (NRB)</td><td>10–15 L/min</td><td>60–90%</td><td>Highest O₂ without intubation; one-way valves on exhalation ports</td></tr>
+        <tr><td>Venturi Mask</td><td>Per setting</td><td>24, 28, 31, 35, 40, 60%</td><td>Precise FiO₂; used in COPD and when exact concentration required</td></tr>
+        <tr><td>High-Flow Nasal Cannula (HFNC)</td><td>Up to 60 L/min</td><td>21–100%</td><td>Heated/humidified; heated tubing required</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Oxygen Safety</h3>
+    <ul>
+      <li>Oxygen supports combustion — no smoking or open flames near oxygen use.</li>
+      <li>Post "Oxygen in Use" signs; no petroleum-based products near face mask.</li>
+      <li>Assess for CO₂ retention in COPD patients at high FiO₂ — titrate to SpO₂ 88–92%.</li>
+      <li>Humidify if flow &gt;4 L/min via nasal cannula, or always with mask oxygen.</li>
+    </ul>
+  </div>
+
+  <div class="content-section">
+    <h2>Oropharyngeal Suctioning</h2>
+    <p>Oropharyngeal (Yankauer) suctioning clears secretions from the mouth and back of the throat to maintain airway patency in patients unable to clear their own secretions.</p>
+
+    <h3>Equipment</h3>
+    <ul>
+      <li>Yankauer (tonsil-tip) suction catheter</li>
+      <li>Suction source (wall or portable): set to 80–150 mmHg for adults</li>
+      <li>Gloves, mask, eye protection</li>
+      <li>Cup of water (to flush catheter)</li>
+    </ul>
+
+    <h3>Procedure</h3>
+    <ol class="steps">
+      <li>Perform hand hygiene; don PPE (gloves, mask, eye protection).</li>
+      <li>Position patient: conscious patient — semi-Fowler's; unconscious — lateral position facing you.</li>
+      <li>Explain procedure.</li>
+      <li>Connect Yankauer catheter to suction tubing; turn suction on; test by placing in cup of water.</li>
+      <li>Insert catheter into mouth along the gum line without applying suction.</li>
+      <li>Apply suction intermittently by covering the vent; move catheter side to side. Do not suction more than 10–15 seconds at a time.</li>
+      <li>Allow patient to rest between suction passes; hyperoxygenate if SpO₂ declines.</li>
+      <li>Rinse catheter with water between passes; suction until airway clear.</li>
+      <li>Turn off suction; disconnect catheter. Discard or store per facility policy.</li>
+      <li>Perform oral care; reposition patient; lower side rails as appropriate.</li>
+      <li>Remove PPE; perform hand hygiene; document secretion characteristics, patient response, SpO₂.</li>
+    </ol>
+
+    <div class="danger-box">
+      <strong>⚠️ Safety:</strong> Prolonged suctioning can cause hypoxia, vagal stimulation (bradycardia), mucosal trauma. Limit each suction pass to ≤15 seconds and allow 30-second rest periods.
+    </div>
+  </div>
+</Layout>

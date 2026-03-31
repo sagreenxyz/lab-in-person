@@ -1,0 +1,136 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="Clinical Judgment Model">
+  <div class="breadcrumb"><a href={base}>Home</a> › Clinical Judgment Model</div>
+
+  <h1>🧠 Clinical Judgment Model</h1>
+
+  <div class="content-section">
+    <h2>Overview</h2>
+    <p>The <strong>NCSBN Clinical Judgment Measurement Model (NCJMM)</strong> describes the cognitive processes nurses use to make clinical decisions. It is the framework underlying the Next Generation NCLEX (NGN) and emphasizes the cognitive skills needed to provide safe, effective care.</p>
+
+    <div class="info-box">
+      <strong>Key principle:</strong> Clinical judgment is not just about knowing facts — it is about recognizing what is relevant, thinking critically, and acting effectively in complex, dynamic patient situations.
+    </div>
+  </div>
+
+  <div class="content-section">
+    <h2>The Six Cognitive Skills (Layer 3 of the NCJMM)</h2>
+
+    <h3>1. Recognize Cues</h3>
+    <p><em>"What matters most right now?"</em></p>
+    <ul>
+      <li>Identify relevant and significant data from all available information (chart, assessment, vital signs, history, patient statements, lab results).</li>
+      <li>Filter out irrelevant information; focus on what is meaningful for this patient at this moment.</li>
+      <li>Includes all sources: objective, subjective, environmental, medical record data.</li>
+    </ul>
+    <div class="info-box">
+      <strong>Example:</strong> A post-operative patient reports sudden-onset chest pain and dyspnea. The cues that matter: SpO₂ drop to 90%, HR 110, BP 88/60, onset 6 hours post-surgery.
+    </div>
+
+    <h3>2. Analyze Cues</h3>
+    <p><em>"What do these cues mean?"</em></p>
+    <ul>
+      <li>Connect and interpret collected cues; identify patterns.</li>
+      <li>Consider prior knowledge of pathophysiology, pharmacology, and expected outcomes.</li>
+      <li>Determine which cues are significant and what conditions they may indicate.</li>
+    </ul>
+    <div class="info-box">
+      <strong>Example:</strong> The combination of sudden onset chest pain, tachycardia, hypotension, and decreased SpO₂ in a post-op patient is consistent with pulmonary embolism (PE).
+    </div>
+
+    <h3>3. Prioritize Hypotheses</h3>
+    <p><em>"What is most likely (and most dangerous) going on?"</em></p>
+    <ul>
+      <li>Generate a list of possible explanations (hypotheses/differential diagnoses).</li>
+      <li>Rank them by probability and urgency/risk of harm.</li>
+      <li>Use clinical reasoning: consider what would happen if the worst-case hypothesis is missed.</li>
+    </ul>
+    <div class="info-box">
+      <strong>Example:</strong> Top hypotheses: (1) Pulmonary embolism — high risk, life-threatening, must rule out; (2) Pneumothorax; (3) Myocardial infarction; (4) Respiratory distress from atelectasis.
+    </div>
+
+    <h3>4. Generate Solutions</h3>
+    <p><em>"What can I do?"</em></p>
+    <ul>
+      <li>Identify evidence-based nursing interventions to address the prioritized hypotheses.</li>
+      <li>Consider independent nursing actions, collaborative actions, and what to delegate.</li>
+      <li>Anticipate orders and prepare to implement them.</li>
+      <li>Consider outcomes of each intervention — what should happen if the hypothesis is correct?</li>
+    </ul>
+    <div class="info-box">
+      <strong>Example:</strong> Elevate HOB; apply supplemental oxygen; notify provider immediately (SBAR); prepare for 12-lead ECG, CT pulmonary angiography, D-dimer; establish IV access; anticipate anticoagulation order.
+    </div>
+
+    <h3>5. Take Action</h3>
+    <p><em>"What do I do — and in what order?"</em></p>
+    <ul>
+      <li>Implement the chosen interventions in order of priority.</li>
+      <li>Provide care within scope of practice; collaborate with the health care team.</li>
+      <li>Use clinical skills competently, safely, and efficiently.</li>
+      <li>Communicate clearly and document actions.</li>
+    </ul>
+    <div class="info-box">
+      <strong>Example:</strong> Nurse positions the patient, applies oxygen at 4 L/min via NC, calls provider using SBAR, obtains 12-lead ECG, initiates IV access, draws labs as ordered.
+    </div>
+
+    <h3>6. Evaluate Outcomes</h3>
+    <p><em>"Did my actions work?"</em></p>
+    <ul>
+      <li>Compare actual patient outcomes against expected outcomes and goals.</li>
+      <li>Reassess and modify the plan if outcomes are not achieved.</li>
+      <li>Recognize new or unexpected cues; re-enter the cycle if the patient's condition changes.</li>
+      <li>Evaluate effectiveness of both nursing and collaborative interventions.</li>
+    </ul>
+    <div class="info-box">
+      <strong>Example:</strong> After oxygen and repositioning, SpO₂ improved to 94% but HR remains elevated. CT confirmed PE. Anticoagulation started. Nurse continues to monitor and evaluate for therapeutic response and complications.
+    </div>
+  </div>
+
+  <div class="content-section">
+    <h2>NCJMM Layers Overview</h2>
+    <table>
+      <thead><tr><th>Layer</th><th>Component</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Clinical Judgment Outcome</td><td>Safe, effective nursing judgment and care decisions</td></tr>
+        <tr><td>2</td><td>Clinical Judgment Process</td><td>The 6 cognitive skills (Recognize → Analyze → Prioritize → Generate → Take Action → Evaluate)</td></tr>
+        <tr><td>3</td><td>Factors Influencing CJ</td><td>Individual factors (knowledge, experience, environment) and context (task, environment)</td></tr>
+        <tr><td>4</td><td>Outcome</td><td>Quality and safety of nursing care delivered</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="content-section">
+    <h2>Comparison: Nursing Process vs. Clinical Judgment Model</h2>
+    <table>
+      <thead><tr><th>Nursing Process</th><th>Clinical Judgment Model</th></tr></thead>
+      <tbody>
+        <tr><td>Assessment</td><td>Recognize Cues</td></tr>
+        <tr><td>Diagnosis</td><td>Analyze Cues + Prioritize Hypotheses</td></tr>
+        <tr><td>Planning</td><td>Generate Solutions</td></tr>
+        <tr><td>Implementation</td><td>Take Action</td></tr>
+        <tr><td>Evaluation</td><td>Evaluate Outcomes</td></tr>
+      </tbody>
+    </table>
+    <p>The Clinical Judgment Model is more granular and explicitly addresses the cognitive thinking required at each step, particularly the analysis and prioritization phases that the traditional nursing process summarizes as "diagnosis."</p>
+  </div>
+
+  <div class="content-section">
+    <h2>NGN Item Types (Next Generation NCLEX)</h2>
+    <p>The NGN uses novel item formats that directly test each of the 6 cognitive skills:</p>
+    <table>
+      <thead><tr><th>Cognitive Skill Tested</th><th>NGN Item Type</th></tr></thead>
+      <tbody>
+        <tr><td>Recognize Cues</td><td>Highlight (text or table); Select all that apply</td></tr>
+        <tr><td>Analyze Cues</td><td>Drop-down menus; Multiple-choice/response</td></tr>
+        <tr><td>Prioritize Hypotheses</td><td>Matrix/grid (rank ordering); Drop-down</td></tr>
+        <tr><td>Generate Solutions</td><td>Matrix/grid; Multiple-response</td></tr>
+        <tr><td>Take Action</td><td>Matrix/grid; Drag and drop</td></tr>
+        <tr><td>Evaluate Outcomes</td><td>Matrix; Drop-down; Multiple-response</td></tr>
+      </tbody>
+    </table>
+  </div>
+</Layout>
