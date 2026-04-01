@@ -1,0 +1,136 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="Head-to-Toe Assessment">
+  <div class="breadcrumb"><a href={base}>Home</a> › Head-to-Toe Assessment</div>
+
+  <h1>🔍 Head-to-Toe Assessment: Full vs. Focused</h1>
+
+  <div class="content-section">
+    <h2>Overview</h2>
+    <p>A head-to-toe assessment is a systematic physical examination used to collect objective data about all body systems. A <strong>full</strong> assessment is performed on admission or at the start of each shift. A <strong>focused</strong> assessment is targeted to a specific problem or system based on the patient's chief complaint, diagnosis, or change in condition.</p>
+
+    <div class="info-box">
+      <strong>IPPA Technique:</strong> Inspection → Palpation → Percussion → Auscultation. (<em>Exception: Abdomen — Inspect, Auscultate, Percuss, Palpate</em> — to avoid altering bowel sounds.)
+    </div>
+  </div>
+
+  <div class="content-section">
+    <h2>Full Head-to-Toe Assessment</h2>
+
+    <h3>General Survey</h3>
+    <ul>
+      <li>Level of consciousness (LOC): Alert, Voice, Pain, Unresponsive (AVPU) or Glasgow Coma Scale (GCS)</li>
+      <li>General appearance: distress, hygiene, body habitus, mood</li>
+      <li>Vital signs: T, P, R, BP, SpO₂, pain score</li>
+      <li>Height and weight; BMI</li>
+    </ul>
+
+    <h3>Neurological</h3>
+    <ul>
+      <li>Orientation: person, place, time, situation (A&amp;O ×4)</li>
+      <li>Pupils: PERRLA (Pupils Equal, Round, Reactive to Light and Accommodation)</li>
+      <li>Cranial nerves: screen CN II, III/IV/VI (vision, EOM), VII (facial symmetry), XII (tongue midline)</li>
+      <li>Motor: strength and equality upper/lower extremities (1–5 scale)</li>
+      <li>Sensation: bilateral comparison</li>
+      <li>Reflexes, coordination if indicated</li>
+    </ul>
+
+    <h3>Head, Eyes, Ears, Nose, Throat (HEENT)</h3>
+    <ul>
+      <li><strong>Head:</strong> Size, shape, scalp integrity, hair distribution</li>
+      <li><strong>Eyes:</strong> Sclera (white/icteric), conjunctiva (pink/pallor), corneal clarity, PERRLA, visual acuity screening</li>
+      <li><strong>Ears:</strong> Pinna shape, external canal, hearing screen (whisper test)</li>
+      <li><strong>Nose:</strong> Patency of nares, septum deviation, drainage</li>
+      <li><strong>Mouth/Throat:</strong> Mucous membrane moisture/color, tongue, teeth/gums, tonsils, uvula midline</li>
+    </ul>
+
+    <h3>Neck</h3>
+    <ul>
+      <li>Lymph nodes: palpate for size, mobility, tenderness (cervical chain)</li>
+      <li>Trachea: midline</li>
+      <li>Thyroid: size, nodules on palpation</li>
+      <li>JVD (jugular venous distension): elevated &gt;3 cm suggests elevated CVP</li>
+      <li>Carotid artery: pulsation (listen for bruits)</li>
+    </ul>
+
+    <h3>Respiratory / Thorax</h3>
+    <ul>
+      <li>Inspect: chest symmetry, AP:lateral diameter, breathing pattern, use of accessory muscles, intercostal retractions</li>
+      <li>Palpate: chest expansion bilaterally, tactile fremitus, tenderness</li>
+      <li>Percuss: resonance (normal), dullness (consolidation/fluid), hyperresonance (pneumothorax)</li>
+      <li>Auscultate: breath sounds bilaterally — clear, crackles (fluid), rhonchi (secretions), wheezes (bronchospasm), pleural friction rub</li>
+    </ul>
+
+    <h3>Cardiovascular</h3>
+    <ul>
+      <li>Inspect: precordial movement, PMI location</li>
+      <li>Palpate: apical pulse (PMI: 5th ICS, MCL)</li>
+      <li>Auscultate: S1 (mitral/tricuspid close), S2 (aortic/pulmonic close), murmurs, S3 (volume overload), S4 (stiff ventricle)</li>
+      <li>Peripheral pulses: bilateral equality, capillary refill (&lt;2 sec), edema grading (+1 to +4)</li>
+    </ul>
+
+    <h3>Abdomen</h3>
+    <ul>
+      <li>Inspect: shape (flat, concave, convex, distended), symmetry, skin, pulsations, stomas</li>
+      <li><strong>Auscultate first:</strong> Bowel sounds all 4 quadrants (normal: 5–35/min); listen 5 min before declaring absent</li>
+      <li>Percuss: tympany (normal air), dullness (organomegaly, fluid)</li>
+      <li>Palpate light then deep: tenderness, guarding, rebound, organomegaly, pulsatile mass</li>
+    </ul>
+
+    <h3>Genitourinary / Reproductive</h3>
+    <ul>
+      <li>Assess bladder distension (suprapubic palpation)</li>
+      <li>Monitor urine output (color, clarity, odor)</li>
+      <li>External genitalia assessment as clinically indicated (with informed consent)</li>
+    </ul>
+
+    <h3>Musculoskeletal</h3>
+    <ul>
+      <li>Range of motion: active vs. passive</li>
+      <li>Muscle strength: bilateral comparison (1–5 scale)</li>
+      <li>Gait (if ambulatory): steady, wide-based, assistive device use</li>
+      <li>Joints: swelling, redness, warmth, deformity</li>
+    </ul>
+
+    <h3>Integumentary (Skin)</h3>
+    <ul>
+      <li>Color: pallor, cyanosis, jaundice, erythema, mottling</li>
+      <li>Temperature, turgor (&lt;2 sec recoil normal in adults), moisture</li>
+      <li>Lesions: describe location, size, shape, color, borders, exudate (OLDCARTS)</li>
+      <li>Pressure injuries: Braden Scale risk; document stage if present</li>
+      <li>IV sites, wound status, dressings</li>
+    </ul>
+
+    <h3>Psychosocial</h3>
+    <ul>
+      <li>Affect and mood</li>
+      <li>Coping mechanisms, support systems</li>
+      <li>Pain, anxiety, safety screening (fall risk, suicide risk)</li>
+    </ul>
+  </div>
+
+  <div class="content-section">
+    <h2>Focused Assessment</h2>
+    <p>A focused assessment homes in on a specific body system or problem. It is performed when responding to a change in patient condition, a specific complaint, or ongoing monitoring of a known issue.</p>
+
+    <h3>Examples</h3>
+    <table>
+      <thead><tr><th>Patient Complaint / Diagnosis</th><th>Focused Systems</th></tr></thead>
+      <tbody>
+        <tr><td>Chest pain</td><td>Cardiovascular, respiratory, pain assessment (PQRSTU)</td></tr>
+        <tr><td>Shortness of breath</td><td>Respiratory, cardiac, SpO₂, vital signs</td></tr>
+        <tr><td>Post-operative abdominal surgery</td><td>Abdomen (bowel sounds, distension, wound), respiratory (incentive spirometry), pain</td></tr>
+        <tr><td>Diabetic patient with foot wound</td><td>Integumentary (wound), vascular (peripheral pulses, ABI), neurological (sensation), blood glucose</td></tr>
+        <tr><td>New onset confusion</td><td>Neurological, vital signs (fever, hypoxia, hypotension), labs (glucose, sodium)</td></tr>
+        <tr><td>Fall risk / after a fall</td><td>Neurological, musculoskeletal, pain, environment assessment</td></tr>
+      </tbody>
+    </table>
+
+    <div class="info-box">
+      <strong>SBAR:</strong> After any significant assessment finding, communicate using SBAR: Situation — Background — Assessment — Recommendation.
+    </div>
+  </div>
+</Layout>
